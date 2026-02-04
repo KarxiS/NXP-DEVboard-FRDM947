@@ -1,0 +1,5 @@
+K:\pv198_du4\xsugar\drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+K:\pv198_du4\xsugar\drivers/fsl_ctimer.h:517:20:CTIMER_StartTimer	16	static
+../source/MCXN947_Project.c:27:13:create_sine	24	static
+../source/MCXN947_Project.c:36:13:get_pulse_period	24	static
+../source/MCXN947_Project.c:42:5:main	32	static

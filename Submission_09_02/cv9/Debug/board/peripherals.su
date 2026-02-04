@@ -1,0 +1,4 @@
+../board/peripherals.c:143:13:LP_FLEXCOMM0_init	8	static
+../board/peripherals.c:210:13:LP_FLEXCOMM6_init	8	static
+../board/peripherals.c:218:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:228:6:BOARD_InitBootPeripherals	8	static

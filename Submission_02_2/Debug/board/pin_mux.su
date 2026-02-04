@@ -1,0 +1,7 @@
+K:\pv192_cv3\xsugar\drivers/fsl_clock.h:1492:20:CLOCK_EnableClock	24	static
+K:\pv192_cv3\xsugar\drivers/fsl_port.h:360:20:PORT_SetPinConfig	32	static
+../board/pin_mux.c:316:6:BOARD_InitBootPins	8	static
+../board/pin_mux.c:344:6:BOARD_InitDEBUG_UARTPins	16	static
+../board/pin_mux.c:418:6:BOARD_InitSWD_DEBUGPins	24	static
+../board/pin_mux.c:515:6:BOARD_InitLEDsPins	32	static
+../board/pin_mux.c:637:6:BOARD_InitBUTTONsPins	24	static

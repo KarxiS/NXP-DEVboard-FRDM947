@@ -1,0 +1,4 @@
+K:\pv192_cv3\xsugar\drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+K:\pv192_cv3\xsugar\drivers/fsl_gpio.h:427:24:GPIO_PinRead	16	static
+../source/MCXN947_Project.c:40:6:delay	24	static
+../source/MCXN947_Project.c:49:5:main	48	static

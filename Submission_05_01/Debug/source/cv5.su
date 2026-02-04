@@ -1,0 +1,9 @@
+K:\pv198cv5\cv5\drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+K:\pv198cv5\cv5\drivers/fsl_lpadc.h:878:24:LPADC_GetStatusFlags	16	static
+K:\pv198cv5\cv5\drivers/fsl_lpadc.h:891:20:LPADC_ClearStatusFlags	16	static
+K:\pv198cv5\cv5\drivers/fsl_lpadc.h:904:24:LPADC_GetTriggerStatusFlags	16	static
+K:\pv198cv5\cv5\drivers/fsl_lpadc.h:916:20:LPADC_ClearTriggerStatusFlags	16	static
+K:\pv198cv5\cv5\drivers/fsl_lpadc.h:1128:20:LPADC_DoSoftwareTrigger	16	static
+K:\pv198cv5\cv5\drivers/fsl_ctimer.h:517:20:CTIMER_StartTimer	16	static
+../source/cv5.c:35:6:ADC0_IRQHandler	24	static
+../source/cv5.c:78:5:main	24	static

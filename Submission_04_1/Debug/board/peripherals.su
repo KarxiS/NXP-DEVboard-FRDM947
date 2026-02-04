@@ -1,0 +1,4 @@
+../board/peripherals.c:169:13:CTIMER0_init	8	static
+../board/peripherals.c:251:13:CTIMER1_init	8	static
+../board/peripherals.c:263:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:273:6:BOARD_InitBootPeripherals	8	static

@@ -1,0 +1,6 @@
+K:\pv198\cv11\drivers/fsl_spc.h:1093:20:SPC_EnableActiveModeAnalogModules	16	static
+K:\pv198\cv11\drivers/fsl_dac.h:284:20:DAC_Enable	16	static
+K:\pv198\cv11\drivers/fsl_dac.h:393:20:DAC_SetData	16	static
+../board/peripherals.c:136:13:DAC1_init	8	static
+../board/peripherals.c:150:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:159:6:BOARD_InitBootPeripherals	8	static

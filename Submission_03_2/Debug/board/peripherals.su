@@ -1,0 +1,6 @@
+K:\pv192_du3\xsugar\CMSIS/core_cm33.h:2358:22:__NVIC_EnableIRQ	16	static
+K:\pv192_du3\xsugar\drivers/fsl_common_arm.h:678:24:EnableIRQ	24	static
+../board/peripherals.c:140:13:CTIMER0_init	8	static
+../board/peripherals.c:187:13:GPIO0_init	8	static
+../board/peripherals.c:196:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:206:6:BOARD_InitBootPeripherals	8	static

@@ -1,0 +1,9 @@
+K:\pv198\cv11\drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+K:\pv198\cv11\drivers/fsl_gpio.h:374:20:GPIO_PortSet	16	static
+K:\pv198\cv11\drivers/fsl_gpio.h:389:20:GPIO_PortClear	16	static
+../source/cv11.c:51:5:main	8	static
+../source/cv11.c:85:6:LCD_Send	24	static
+../source/cv11.c:121:6:LCD_Delay	16	static
+../source/cv11.c:125:6:LCD_Init	8	static
+../source/cv11.c:137:6:LCD_Clear	8	static
+../source/cv11.c:142:6:LCD_Print	24	static

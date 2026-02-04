@@ -1,0 +1,5 @@
+../board/peripherals.c:187:13:LP_FLEXCOMM5_init	8	static
+../board/peripherals.c:228:13:CTIMER0_init	8	static
+../board/peripherals.c:270:13:CTIMER1_init	8	static
+../board/peripherals.c:278:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:289:6:BOARD_InitBootPeripherals	8	static
